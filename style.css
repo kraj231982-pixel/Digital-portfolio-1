@@ -1,0 +1,301 @@
+/* Global Styles */
+
+* {
+
+  padding: 0;
+
+  margin: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: Nunito, sans-serif;
+
+  position: relative;
+
+}
+
+/* Header Section */
+
+header {
+
+  width: 100%;
+
+  height: 80px;
+
+  background-color: #150f41;
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  z-index: 3;
+
+  padding: 0px 40px;
+
+}
+
+header .header-container {
+
+  background-color: #150f41;
+
+  position: sticky;
+
+  top: 0px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  max-width: 1172px;
+
+  margin: 0 auto;
+
+  padding: 0px 80px;
+
+}
+
+/* Hero Section */
+
+.container .section-hero {
+
+  background: rgb(21, 15, 65);
+
+  background: #00d4ff 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-top: 80px;
+
+  min-height: calc(100vh - 80px);
+
+}
+
+.hero-section-content h1 {
+
+  font-size: 36px;
+
+}
+
+.hero-section-content .tag-line {
+
+  font-size: 24px;
+
+}
+
+.profile-wrapper {
+
+  width: 250px;
+
+  height: 250px;
+
+  border-radius: 50%;
+
+  margin: 30px auto;
+
+}
+
+.profile-wrapper img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+}
+
+/* About Me Section */
+
+#about {
+
+  padding: 80px;
+
+  text-align: center;
+
+}
+
+#about h2 {
+
+  font-size: 32px;
+
+  margin-bottom: 12px;
+
+}
+
+/* Skills and Tools Section */
+
+#skills {
+
+  padding: 80px;
+
+  text-align: center;
+
+}
+
+#skills ul {
+
+  list-style: none;
+
+}
+
+#skills li {
+
+  display: inline-block;
+
+  margin: 10px;
+
+  padding: 10px 20px;
+
+  border-radius: 5px;
+
+  background-color: #f0f0f0;
+
+}
+
+/* Featured Project Section */
+
+#projects {
+
+  padding: 80px;
+
+  text-align: center;
+
+}
+
+.project-grid {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+}
+
+.project-card {
+
+  margin: 20px;
+
+  padding: 20px;
+
+  border-radius: 5px;
+
+  background-color: #f0f0f0;
+
+  width: calc(33.33% - 20px);
+
+}
+
+.project-card img {
+
+  width: 100%;
+
+  height: 150px;
+
+  object-fit: cover;
+
+  border-radius: 5px 5px 0 0;
+
+}
+
+/* Contact Me Section */
+
+#contact {
+
+  padding: 80px;
+
+  text-align: center;
+
+}
+
+#contact form {
+
+  max-width: 500px;
+
+  margin: 0 auto;
+
+  padding: 20px;
+
+  border-radius: 5px;
+
+  background-color: #f0f0f0;
+
+}
+
+#contact input, #contact textarea {
+
+  width: 100%;
+
+  padding: 10px;
+
+  margin-bottom: 20px;
+
+  border: none;
+
+  border-radius: 5px;
+
+}
+
+/* Footer Section */
+
+footer {
+
+  background-color: #150f41;
+
+  height: 40px;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 10px;
+
+}
+
+footer .footer-container {
+
+  line-height: 40px;
+
+  max-width: 1172px;
+
+  margin: 0 auto;
+
+  font-size: 18px;
+
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .project-card {
+
+    width: calc(50% - 20px);
+
+  }
+
+}
+
+@media (max-width: 400px) {
+
+  .project-card {
+
+    width: 100%;
+
+  }
+
+}
